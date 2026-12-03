@@ -20,7 +20,7 @@ export const tours = [
     title: 'Kashmir Valley Escape',
     region: 'Jammu & Kashmir · India',
     duration: '8 days / 7 nights',
-    price: 28999,
+    price: 2899,
     rating: 4.9,
     groupSize: '12 max',
     image:
@@ -48,7 +48,7 @@ export const tours = [
     title: 'Kerala Backwater Journey',
     region: 'Kerala · India',
     duration: '7 days / 6 nights',
-    price: 24999,
+    price: 2199,
     rating: 4.8,
     groupSize: '10 max',
     image:
@@ -76,7 +76,7 @@ export const tours = [
     title: 'Rajasthan Heritage Trail',
     region: 'Rajasthan · India',
     duration: '8 days / 7 nights',
-    price: 31999,
+    price: 3499,
     rating: 4.9,
     groupSize: '12 max',
     image:
@@ -104,7 +104,7 @@ export const tours = [
     title: 'Himachal Mountain Retreat',
     region: 'Himachal Pradesh · India',
     duration: '7 days / 6 nights',
-    price: 22999,
+    price: 3199,
     rating: 4.9,
     groupSize: '12 max',
     image:
@@ -132,7 +132,7 @@ export const tours = [
     title: 'Varanasi Cultural Stay',
     region: 'Uttar Pradesh · India',
     duration: '4 days / 3 nights',
-    price: 14999,
+    price: 3999,
     rating: 4.9,
     groupSize: '10 max',
     image:
@@ -160,7 +160,7 @@ export const tours = [
     title: 'Goa Coast and Culture',
     region: 'Goa · India',
     duration: '5 days / 4 nights',
-    price: 18999,
+    price: 4299,
     rating: 4.8,
     groupSize: '12 max',
     image:
