@@ -1,8 +1,8 @@
 export const brand = {
-  name: 'SMA',
-  tagline: 'Curated journeys across India’s mountains, coasts, and culture.',
-  phone: '+91 9148495208',
-  email: 'mdkhizer15@gmail.com',
+  name: 'SMA Travels',
+  tagline: 'corporation colony govindarajanagar bangalore 560079.',
+  phone: '+91 9513779513',
+  email: 'smatravels25@gmail.comm',
 }
 
 export const navLinks = [
@@ -24,7 +24,7 @@ export const tours = [
     rating: 4.9,
     groupSize: '12 max',
     image:
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=80',
+      'https://',
     heroVideo: 'https://www.youtube.com/embed/CH3F86OyoYo',
     coords: [34.0837, 74.7973],
     zoom: 7,
@@ -36,7 +36,7 @@ export const tours = [
     ],
     includes: ['Hotels', 'Breakfast daily', 'Local transfers', 'Guided sightseeing'],
     gallery: [
-      'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80',
+      'https',
       'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80',
       'https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&q=80',
     ],

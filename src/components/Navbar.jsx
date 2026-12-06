@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Compass } from 'lucide-react'
-import { brand, navLinks } from '../data/tours'
+import { Menu, X } from 'lucide-react'
+import { navLinks } from '../data/tours'
+
+const navbarImage = '/WhatsApp%20Image%202026-12-06%20at%203.45.49%20PM.jpeg'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -26,8 +28,7 @@ export default function Navbar() {
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
     >
       <a href="#home" className="navbar__brand" onClick={(e) => { e.preventDefault(); scrollTo('home') }}>
-        <Compass size={28} strokeWidth={2.2} />
-        <span>{brand.name}</span>
+        <img className="navbar__logo" src={navbarImage} alt="SMA Travels" />
       </a>
 
       <nav className="navbar__links" aria-label="Main">

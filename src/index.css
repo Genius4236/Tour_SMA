@@ -180,11 +180,17 @@ h2 {
 .navbar__brand {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 650;
-  font-size: 0.95rem;
-  color: var(--heading);
   margin-right: auto;
+}
+
+.navbar__logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: #fff;
 }
 
 .navbar__links {

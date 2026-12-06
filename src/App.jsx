@@ -20,7 +20,7 @@ function App() {
       <main>
         <Hero />
         <Packages
-          selectedId={selectedId}
+          // selectedId={selectedId}
           onSelectTour={setSelectedId}
           onRequestQuote={(tour) => setModalTour(tour)}
         />
