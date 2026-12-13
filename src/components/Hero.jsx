@@ -3,9 +3,9 @@ import { ArrowDown, MapPin } from 'lucide-react'
 import { brand, stats } from '../data/tours'
 
 const heroPhotos = [
-  'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80',
-  'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80',
-  'https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80',
+  // 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80',
+  // 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80',
+  // 'https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80',
 ]
 
 export default function Hero() {
@@ -13,7 +13,7 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="hero__media" aria-hidden="true">
         <img
-          src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=80"
+          src="https://ik.imagekit.io/genius4236/SMA%20TRAVEL/WhatsApp%20Image%202026-12-06%20at%203.45.49%20PM.jpeg"
           alt=""
         />
         <div className="hero__veil" />

@@ -27,10 +27,11 @@ function PackageCard({ tour, index, onSelect, isActive }) {
     >
       <div className="package-card__media">
         <img src={tour.image} alt={tour.title} loading="lazy" />
-        <div className="package-card__price">
+        {/* if WANNA SET THE PRICE THEN UNCOMMENT BELOW CODE */}
+        {/* <div className="package-card__price">
           <span>From</span>
           <strong>₹{tour.price.toLocaleString()}</strong>
-        </div>
+        </div> */}
       </div>
       <div className="package-card__body">
         <p className="package-card__region">{tour.region}</p>
@@ -81,7 +82,7 @@ export default function Packages({ selectedId, onSelectTour, onRequestQuote }) {
         </div>
 
         <AnimatePresence mode="wait">
-          <motion.div
+          {/* <motion.div
             key={selected.id}
             className="package-detail"
             initial={{ opacity: 0, y: 24 }}
@@ -128,7 +129,7 @@ export default function Packages({ selectedId, onSelectTour, onRequestQuote }) {
                 <img src={selected.image} alt="" />
               </div>
             </div>
-          </motion.div>
+          </motion.div> */}
         </AnimatePresence>
       </div>
     </section>

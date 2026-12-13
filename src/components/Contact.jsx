@@ -37,7 +37,7 @@ export default function Contact() {
           >
             <label>
               Full name
-              <input type="text" name="name" placeholder="MD KHIZER" required />
+              <input type="text" name="name" placeholder="YOUR NAME" required />
             </label>
             <label>
               Email
