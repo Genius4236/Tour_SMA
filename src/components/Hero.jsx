@@ -39,7 +39,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.24, duration: 0.6 }}
           >
-            {brand.tagline} Packages include photography, destination films, and precise map locations.
+            {brand.tagline} Packages include photography, destination films.
           </motion.p>
 
           <motion.div

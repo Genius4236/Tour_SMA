@@ -10,7 +10,7 @@ export const navLinks = [
   { id: 'packages', label: 'Packages' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'videos', label: 'Videos' },
-  { id: 'destinations', label: 'Map' },
+  // { id: 'destinations', label: 'Map' },
   { id: 'contact', label: 'Contact' },
 ]
 
