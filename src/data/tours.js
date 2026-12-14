@@ -1,6 +1,6 @@
 export const brand = {
   name: 'SMA Travels',
-  tagline: 'corporation colony govindarajanagar bangalore 560079.',
+  // tagline: 'corporation colony govindarajanagar bangalore 560079.',
   phone: '+91 9513779513',
   email: 'smatravels25@gmail.comm',
 }

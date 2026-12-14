@@ -31,15 +31,13 @@ export default function Hero() {
            <h1>SMA Travels</h1>
           </motion.p>
 
-        
-
           <motion.p
             className="hero__subtitle"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.24, duration: 0.6 }}
           >
-            {brand.tagline} Packages include photography, destination films.
+            {/* {brand.tagline} Packages include photography, destination films. */}
           </motion.p>
 
           <motion.div
