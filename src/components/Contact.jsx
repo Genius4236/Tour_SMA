@@ -22,6 +22,10 @@ export default function Contact() {
                 <a href={`tel:${brand.phone.replace(/\s/g, '')}`}>{brand.phone}</a>
               </li>
               <li>
+                <Phone size={20} />
+                <a href={`tel:${brand.phone1.replace(/\s/g, '')}`}>{brand.phone1}</a>
+              </li>
+              <li>
                 <Mail size={20} />
                 <a href={`mailto:${brand.email}`}>{brand.email}</a>
               </li>
@@ -41,7 +45,7 @@ export default function Contact() {
             </label>
             <label>
               Email
-              <input type="email" name="email" placeholder="mdkhizer15@email.com" required />
+              <input type="email" name="email" placeholder="example@email.com" required />
             </label>
             <label>
               Dream destination

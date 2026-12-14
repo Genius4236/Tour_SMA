@@ -2,7 +2,8 @@ export const brand = {
   name: 'SMA Travels',
   // tagline: 'corporation colony govindarajanagar bangalore 560079.',
   phone: '+91 9513779513',
-  email: 'smatravels25@gmail.comm',
+  phone1: '+91 8867809209',
+  email: 'smatravels25@gmail.com',
 }
 
 export const navLinks = [
