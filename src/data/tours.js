@@ -9,40 +9,182 @@ export const brand = {
 export const navLinks = [
   { id: 'home', label: 'Home' },
   { id: 'packages', label: 'Packages' },
-  { id: 'gallery', label: 'Gallery' },
+  // { id: 'gallery', label: 'Gallery' },
   { id: 'videos', label: 'Videos' },
-  // { id: 'destinations', label: 'Map' },
+  { id: 'destinations', label: 'Map' },
   { id: 'contact', label: 'Contact' },
 ]
 
 export const tours = [
   {
-    id: 'kashmir-valley',
-    title: 'Kashmir Valley Escape',
+    id: 'Kashmir',
+    title: 'Kashmir',
     region: 'Jammu & Kashmir · India',
-    duration: '8 days / 7 nights',
+    duration: '5 days / 4 nights',
     price: 2899,
     rating: 4.9,
-    groupSize: '12 max',
+    groupSize: '2,4,6,8,10',
     image:
-      'https://',
+      'https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     heroVideo: 'https://www.youtube.com/embed/CH3F86OyoYo',
     coords: [34.0837, 74.7973],
     zoom: 7,
     highlights: [
-      'Shikara ride on Dal Lake',
-      'Mughal gardens of Srinagar',
-      'Gulmarg gondola and mountain views',
-      'Pahalgam valley excursion',
+      'Srinagar sightseeing: Nishat Bagh, Shalimar Bagh, Chashme Shahi and Pari Mahal',
+      'Sonamarg excursion, including Thajiwas Glacier (weather and access permitting)',
+      'Gulmarg meadows, St. Mary’s Church and golf course',
+      'Pahalgam sightseeing: Betaab Valley, Aru Valley, Lidder River and local market',
     ],
-    includes: ['Hotels', 'Breakfast daily', 'Local transfers', 'Guided sightseeing'],
+    includes: [
+      '3 nights at Hotel City Grace, Srinagar, and 1 night at Royal Clif Resort, Pahalgam',
+      'Double/triple-sharing accommodation; extra bed or mattress as per occupancy',
+      'Daily breakfast for 4 mornings and dinner for 4 nights (hotel menu and timings)',
+      'Srinagar airport or railway-station pickup and drop',
+      'Private vehicle for the listed transfers and sightseeing, including driver allowance, fuel and parking',
+      'Srinagar, Sonamarg, Gulmarg and Pahalgam sightseeing',
+      'One-hour Dal Lake Shikara ride, if included in the confirmed booking',
+    ],
+    accommodation: {
+      // category: '3-star accommodation',
+      stays: [
+        '3 nights at Hotel City Grace, Srinagar',
+        '1 night at Royal Clif Resort, Pahalgam',
+        'Rooms on a double/triple-sharing basis; extra bed or mattress according to occupancy',
+      ],
+    },
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Arrival in Srinagar & local sightseeing',
+        stay: 'Srinagar — Hotel City Grace',
+        activities: [
+          {
+            title: 'Arrival and hotel transfer',
+            description: 'Pickup from Srinagar Airport or railway station, transfer to the hotel, check-in and time to freshen up.',
+          },
+          {
+            title: 'Srinagar sightseeing',
+            description: 'Visit Nishat Bagh, Shalimar Bagh, Chashme Shahi and Pari Mahal.',
+          },
+          {
+            title: 'Evening Shikara ride',
+            description: 'Enjoy a one-hour ride on Dal Lake; confirm that it is included in the final booking.',
+          },
+        ],
+      },
+      {
+        day: 'Day 2',
+        title: 'Sonamarg excursion',
+        stay: 'Srinagar — Hotel City Grace',
+        activities: [
+          {
+            title: 'Full-day trip from Srinagar',
+            description: 'Scenic drive to Sonamarg Valley, also known as the Meadow of Gold, with views of the surrounding mountains and Sindh River.',
+          },
+          {
+            title: 'Explore the area',
+            description: 'Visit Thajiwas Glacier and Baltal Valley where weather and local access allow. A short trek is optional; pony rides are self-sponsored.',
+          },
+          {
+            title: 'Weather and local costs',
+            description: 'Thajiwas Glacier access and timings may change with weather, road conditions or local regulations. Local vehicles, Zero Point excursions and activities are extra.',
+          },
+        ],
+      },
+      {
+        day: 'Day 3',
+        title: 'Srinagar to Gulmarg excursion',
+        stay: 'Srinagar — Hotel City Grace',
+        activities: [
+          {
+            title: 'Morning drive',
+            description: 'After breakfast, drive via Tangmarg to Gulmarg, the Meadow of Flowers.',
+          },
+          {
+            title: 'Gulmarg sightseeing',
+            description: 'Explore Gulmarg meadows, St. Mary’s Church and the golf course. Seasonal snow activities depend on availability.',
+          },
+          {
+            title: 'Gondola',
+            description: 'Gulmarg Gondola Phase 1 and Phase 2 tickets are not included and are subject to weather and operations.',
+          },
+          {
+            title: 'Return to Srinagar',
+            description: 'Return to Srinagar for dinner and overnight stay.',
+          },
+        ],
+      },
+      {
+        day: 'Day 4',
+        title: 'Srinagar to Pahalgam',
+        stay: 'Pahalgam — Royal Clif Resort',
+        activities: [
+          {
+            title: 'Drive to Pahalgam',
+            description: 'After breakfast and hotel check-out, travel through the countryside to Pahalgam.',
+          },
+          {
+            title: 'En-route sightseeing',
+            description: 'Stop at Pampore saffron fields, Awantipora Ruins and apple orchards where seasonal conditions permit.',
+          },
+          {
+            title: 'Pahalgam sightseeing',
+            description: 'Explore Betaab Valley, Aru Valley, views of the Lidder River and Pahalgam Market. Local union vehicle charges are extra.',
+          },
+          {
+            title: 'Evening',
+            description: 'Check in to the resort, have dinner and stay overnight in Pahalgam.',
+          },
+        ],
+      },
+      {
+        day: 'Day 5',
+        title: 'Pahalgam to Srinagar — departure',
+        activities: [
+          {
+            title: 'Morning and check-out',
+            description: 'Enjoy breakfast, check out of the resort and begin the drive to Srinagar.',
+          },
+          {
+            title: 'Departure transfer',
+            description: 'Drop-off at Srinagar International Airport or railway station according to your departure schedule.',
+          },
+        ],
+      },
+    ],
+    exclusions: [
+      'Flight and train tickets',
+      'Gulmarg Gondola Phase 1 and Phase 2 tickets',
+      'Pony rides, horse riding and adventure or recreational activities',
+      'Pahalgam local union vehicle charges',
+      'Sonamarg local vehicle and optional Zero Point excursion charges',
+      'Monument, garden and attraction entry tickets',
+      'Lunch, snacks, beverages and additional meals',
+      'Room service, laundry, telephone and personal expenses',
+      'Early check-in and late check-out charges',
+      'Additional sightseeing not listed in the itinerary',
+      'Expenses caused by weather disruptions, road closures or other unforeseen circumstances',
+      'GST, if applicable and not included in the quotation',
+    ],
+    travelInfo: [
+      'Carry valid government-issued photo identification and some cash for remote destinations.',
+      'Wear comfortable walking shoes and bring warm clothing, even in summer.',
+      'Keep medicines and personal essentials with you; follow local traffic, weather, security and activity-safety instructions.',
+      'Avoid restricted areas and keep belongings secure in crowded tourist areas.',
+      'Sightseeing and timings may change because of weather, road conditions or government regulations.',
+    ],
+    // emergencyContacts: [
+    //   { label: 'Tourist Police', number: '1363' },
+    //   { label: 'Police', number: '100' },
+    //   { label: 'Ambulance', number: '102' },
+    // ],
     gallery: [
-      'https',
+      'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1200&q=80',
       'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80',
       'https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&q=80',
     ],
     description:
-      'Explore Srinagar, Dal Lake, Gulmarg, and the mountain scenery of the Kashmir Valley.',
+      'Explore Srinagar, Gulmarg, Sonamarg and the mountain scenery of the Pahalgam valley.',
   },
   {
     id: 'kerala-backwaters',
@@ -63,7 +205,7 @@ export const tours = [
       'Fort Kochi heritage walk',
       'Traditional Kerala cuisine',
     ],
-    includes: ['Hotels and houseboat', 'Breakfast daily', 'Local transfers', 'Guided sightseeing'],
+    includes: ['Hotels and houseboat', 'daily breakfast and dinner', 'Local transfers', 'Guided sightseeing'],
     gallery: [
       'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800&q=80',
       'https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=800&q=80',
