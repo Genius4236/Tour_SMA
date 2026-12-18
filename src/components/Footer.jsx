@@ -21,7 +21,7 @@ export default function Footer() {
         </nav>
         <p className="footer__copy">
           © {year} {brand.name}. 
-          {/* Demo site — images via Unsplash, maps via OpenStreetMap. */}
+          Made with ❤️ by MDKHIZER
         </p>
       </div>
     </footer>
