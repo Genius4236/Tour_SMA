@@ -68,7 +68,7 @@ export default function Packages({ selectedId, onSelectTour, onRequestQuote }) {
     <section id="packages" className="section packages" ref={ref}>
       <div className={`container reveal ${visible ? 'reveal--in' : ''}`}>
         <p className="eyebrow">Tour packages</p>
-        <h2>Complete itineraries, ready to book</h2>
+        <h2>Complete packages, ready to book</h2>
         <p className="section__lead">
           Every package includes day-by-day plans, gallery previews, destination video, and map pin.
         </p>
